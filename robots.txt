@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eocntkfkd1-sudo.github.io/career-compass/sitemap.xml

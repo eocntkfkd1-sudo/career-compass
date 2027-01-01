@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>진로 나침반 | 중·고등·대학·취준생 무료 진로·적성 진단 (RIASEC 3분 검사)</title>
+<meta name="description" content="중·고등학생과 대학생·취준생을 위한 무료 3분 진로·적성 진단. 12문항 RIASEC 검사로 흥미 유형을 찾고, 학과·직무 20종 탐색 카드와 현실 Q&A 16선, 1만 원 정밀 진로 리포트(성적·약점 분석·12주 실행 계획)까지 한 곳에서.">
+<meta name="keywords" content="진로, 적성검사, RIASEC, 무료 진로상담, 학과 추천, 직무 추천, 중고등학생 진로, 취준생 진로, 진로 나침반">
+<meta name="author" content="진로 나침반">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eocntkfkd1-sudo.github.io/career-compass/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="진로 나침반">
+<meta property="og:title" content="진로 나침반 | 3분 무료 진로·적성 진단">
+<meta property="og:description" content="12문항으로 흥미 유형을 찾고, 학과·직무 탐색과 현실 Q&A, 성적표·약점까지 분석하는 1만 원 정밀 진로 리포트. 로그인·서버 저장 없는 무료 진단부터 시작하세요.">
+<meta property="og:url" content="https://eocntkfkd1-sudo.github.io/career-compass/">
+<meta property="og:image" content="https://eocntkfkd1-sudo.github.io/career-compass/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="진로 나침반 | 3분 무료 진로·적성 진단">
+<meta name="twitter:description" content="중·고등·대학·취준생을 위한 무료 RIASEC 3분 진단과 현실적인 진로 탐색.">
+<meta name="twitter:image" content="https://eocntkfkd1-sudo.github.io/career-compass/assets/og-image.png">
+<meta name="theme-color" content="#2563EB">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- AdSense 승인 후 아래 계정 메타와 adsbygoogle 스크립트를 삽입하고, 광고 슬롯을 넣을 자리에 <ins class="adsbygoogle">를 추가하세요.
+<meta name="google-adsense-account" content="ca-pub-내_게시자_ID">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-내_게시자_ID" crossorigin="anonymous"></script>
+-->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "진로 나침반",
+  "alternateName": "Career Compass",
+  "url": "https://eocntkfkd1-sudo.github.io/career-compass/",
+  "inLanguage": "ko-KR",
+  "description": "중·고등학생과 대학생·취준생을 위한 무료 3분 진로·적성 진단과 학과·직무 탐색, 1만 원 정밀 진로 리포트."
+}
+</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="진로 나침반 홈">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#2563EB"/>
+        <circle cx="16" cy="16" r="9.4" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/>
+        <path d="M21.8 10.2l-3.4 8.2-8.2 3.4 3.4-8.2z" fill="#fff"/>
+        <circle cx="16" cy="16" r="1.5" fill="#2563EB"/>
+      </svg>
+      <span class="brand-text">진로 나침반</span>
+      <span class="brand-sub">Career Compass</span>
+    </a>
+
+    <nav class="main-nav" aria-label="주요 메뉴">
+      <a class="nav-link" href="#quiz"><span class="nl-full">3분 진단</span><span class="nl-short">진단</span></a>
+      <a class="nav-link" href="#explore"><span class="nl-full">학과·직무 탐색</span><span class="nl-short">탐색</span></a>
+      <a class="nav-link" href="#qna"><span class="nl-full">현실 Q&amp;A</span><span class="nl-short">Q&amp;A</span></a>
+      <a class="nav-link" href="about.html"><span class="nl-full">소개</span><span class="nl-short">소개</span></a>
+      <a class="nav-report" href="#report"><span class="nl-full">1만 원 리포트</span><span class="nl-short">1만 원 리포트</span></a>
+    </nav>
+
+    <div class="track-switch" role="group" aria-label="트랙 선택">
+      <button type="button" class="tw-btn" id="track-school" data-track="school" aria-pressed="true"><span class="tw-emoji" aria-hidden="true">🎒</span>중·고등학생</button>
+      <button type="button" class="tw-btn" id="track-career" data-track="career" aria-pressed="false"><span class="tw-emoji" aria-hidden="true">🎓</span>대학생·취준생</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-h1">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">무료 자기이해 진단 · 로그인 없음 · 서버 저장 없음</span>
+        <h1 id="hero-h1">중·고등학생을 위한 <span class="accent">3분 진로·적성 나침반</span></h1>
+        <p class="lead" id="hero-lead">12문항으로 나의 흥미 유형(RIASEC)을 찾고, 어울리는 학과·선택과목·학년별 활동까지 한 번에 정리합니다. 진단 결과는 오직 내 브라우저에만 남습니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quiz">3분 진단 시작하기</a>
+          <a class="btn btn-secondary" href="#explore">학과·직무 탐색</a>
+          <a class="btn btn-ghost" href="#report">1만 원 정밀 리포트 →</a>
+        </div>
+        <ul class="hero-meta">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>12문항 · 약 3분</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z" stroke-linejoin="round"/></svg>무료 · 100% 로컬 처리</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>탐색 카드 20종 · Q&amp;A 16선</li>
+        </ul>
+      </div>
+
+      <div class="hero-panel" aria-hidden="true">
+        <div class="panel-card">
+          <div class="panel-head">
+            <span class="panel-title">RIASEC 흥미 유형 미리보기</span>
+            <span class="panel-note">예시 화면</span>
+          </div>
+          <div class="preview-bars">
+            <div class="preview-bar"><span class="pl">현실형 R</span><span class="pt"><span class="pf" style="width:48%"></span></span><span class="pv">48</span></div>
+            <div class="preview-bar"><span class="pl">탐구형 I</span><span class="pt"><span class="pf" style="width:82%"></span></span><span class="pv">82</span></div>
+            <div class="preview-bar"><span class="pl">예술형 A</span><span class="pt"><span class="pf" style="width:64%"></span></span><span class="pv">64</span></div>
+            <div class="preview-bar"><span class="pl">사회형 S</span><span class="pt"><span class="pf" style="width:40%"></span></span><span class="pv">40</span></div>
+            <div class="preview-bar"><span class="pl">진취형 E</span><span class="pt"><span class="pf" style="width:55%"></span></span><span class="pv">55</span></div>
+            <div class="preview-bar"><span class="pl">관습형 C</span><span class="pt"><span class="pf" style="width:36%"></span></span><span class="pv">36</span></div>
+          </div>
+          <p class="panel-foot">실제 진단을 마치면 이 6유형 점수가 레이더 차트와 막대로 표시되고, 상위 2유형 조합 해석이 붙습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section id="quiz" class="section" aria-labelledby="quiz-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">무료 진단</span>
+        <h2 class="section-title" id="quiz-title">3분 진로·적성 진단</h2>
+        <p class="section-lead" id="quiz-lead">중·고등학교 현실 상황에 맞춘 12문항으로 흥미 유형을 찾습니다. 정답은 없고, 평소의 나와 가까운 쪽을 고르면 됩니다.</p>
+      </div>
+
+      <div class="card quiz-card">
+        <!-- Intro -->
+        <div id="quiz-intro">
+          <h3 class="quiz-intro-title" id="quiz-intro-title">중·고등학생용 3분 진로·적성 진단</h3>
+          <p class="quiz-intro-desc" id="quiz-intro-desc">6가지 흥미 유형(RIASEC)을 각 2문항씩 묻습니다. 결과 화면에서 유형별 점수, 상위 2유형 조합 해석, 추천 계열·학과 4개, 고교 선택과목 방향, 학년별 활동 로드맵 3단계를 바로 확인할 수 있습니다.</p>
+          <div class="type-chips" id="type-chips" aria-label="6가지 흥미 유형"></div>
+          <div class="quiz-notice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5" stroke-linecap="round"/></svg>
+            <span>이 진단은 <b>공식 심리검사가 아닌 참고용 자기이해 도구</b>입니다. 답변과 결과는 서버로 전송되지 않고 이 브라우저(localStorage)에만 저장됩니다.</span>
+          </div>
+          <div class="quiz-intro-actions">
+            <button type="button" class="btn btn-primary" id="quiz-start">진단 시작하기</button>
+            <button type="button" class="btn btn-secondary" id="quiz-view-saved" hidden>지난 결과 보기</button>
+          </div>
+          <div class="saved-banner" id="saved-banner" hidden>
+            <span id="saved-banner-text"></span>
+            <button type="button" class="btn btn-secondary btn-sm" id="saved-banner-btn">지난 결과 보기</button>
+          </div>
+        </div>
+
+        <!-- Play -->
+        <div id="quiz-play" hidden>
+          <div class="quiz-topline">
+            <span class="quiz-track-tag" id="quiz-track-tag">중·고등학생 트랙</span>
+            <span class="quiz-count" id="quiz-count">1 / 12</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="quiz-progressbar"><div class="progress-fill" id="quiz-progress"></div></div>
+          <div class="q-block">
+            <div class="q-index" id="q-index">Q1</div>
+            <h3 class="q-text" id="q-text"></h3>
+            <p class="q-sub">평소의 나와 얼마나 가까운가요?</p>
+          </div>
+          <div class="likert" id="likert" role="group" aria-label="5점 척도 선택"></div>
+          <div class="quiz-nav">
+            <button type="button" class="btn btn-secondary btn-sm" id="quiz-prev">← 이전</button>
+            <span class="hint" id="quiz-hint">답을 고르면 다음 문항으로 넘어갑니다.</span>
+            <button type="button" class="btn btn-primary btn-sm" id="quiz-next" disabled>다음 →</button>
+          </div>
+        </div>
+
+        <!-- Result -->
+        <div id="quiz-result" hidden>
+          <div id="result-body"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore -->
+  <section id="explore" class="section section-alt" aria-labelledby="explore-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">탐색</span>
+        <h2 class="section-title" id="explore-title">학과·계열 탐색</h2>
+        <p class="section-lead" id="explore-lead">20개 학과·계열 카드를 눌러 하는 일, 어울리는 성향, 추천 선택과목, 관련 직업, 준비 팁을 확인하세요.</p>
+      </div>
+      <div class="explore-tools">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5" stroke-linecap="round"/></svg>
+          <input type="search" class="search-input" id="explore-search" placeholder="학과·계열·직업 검색 (예: 컴퓨터, 간호, 디자인)" aria-label="학과·직업 검색" autocomplete="off">
+        </div>
+        <div class="filter-chips" id="explore-chips" role="group" aria-label="계열 필터"></div>
+        <div class="result-count" id="explore-count" aria-live="polite"></div>
+      </div>
+      <div class="card-grid" id="explore-grid"></div>
+      <div class="empty-state" id="explore-empty" hidden>검색 결과가 없습니다. 다른 키워드나 계열을 선택해 보세요.</div>
+    </div>
+  </section>
+
+  <!-- Q&A -->
+  <section id="qna" class="section" aria-labelledby="qna-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">현실 Q&amp;A</span>
+        <h2 class="section-title" id="qna-title">고민별 현실 Q&amp;A</h2>
+        <p class="section-lead" id="qna-lead">문과·이과 선택, 내신, 특성화고, 부모님과의 갈등처럼 중·고등학생이 실제로 가장 많이 묻는 8가지에 솔직하게 답했습니다.</p>
+      </div>
+      <div class="qna-list" id="qna-list"></div>
+    </div>
+  </section>
+
+  <!-- Report -->
+  <section id="report" class="section section-alt" aria-labelledby="report-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">유료 · 1회성 · 만 14세 이상 전용</span>
+        <h2 class="section-title" id="report-title">1만 원 정밀 진로 리포트</h2>
+        <p class="section-lead">무료 진단은 “흥미의 방향”까지만 보여 줍니다. 정밀 리포트는 성적표·과목·성격·취향·약점을 교차 분석해, 지금 무엇을 먼저 고쳐야 하는지와 12주 실행 계획까지 PDF 한 부로 정리합니다.</p>
+      </div>
+
+      <div class="report-hero">
+        <div class="report-pitch">
+          <h3>“냉정하지만 따뜻한 현실 분석”으로 갑니다</h3>
+          <p>칭찬만 늘어놓는 검사는 도움이 되지 않습니다. 좋아하는 것과 잘하는 것은 살려 주되, <b>성적표에서 발목 잡는 과목</b>과 <b>미루기·완벽주의·끈기 같은 학습·준비 패턴의 약점</b>을 직설적으로 짚고, 이번 주에 당장 할 수 있는 개선 방향까지 내려 드립니다.</p>
+          <div class="tone-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19h16M7 15V9m5 6V5m5 10v-4" stroke-linecap="round"/></svg>
+            <span>아부나 뜬구름 잡는 교훈은 뺐습니다. 대신 <b>현실적인 합격·취업 가능선</b>과 <b>피해야 할 선택</b>, <b>약점을 줄이는 우선순위</b>를 숫자와 사실 중심으로 적습니다.</span>
+          </div>
+          <ul class="price-terms" style="margin-top:16px">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>대상: 만 14세 이상</b> (중3·고등학생·대학생·취준생) 전용</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>이름·학교명은 받지 않습니다. <b>실명 없는 닉네임(선택)</b>과 권역·학교 유형만으로 분석합니다.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>성적표는 사이트에 업로드하지 않고, <b>메일 앱에서 첨부</b>해 보내 주시면 됩니다.</span></li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <div class="price-top">
+            <span class="price-badge">1회성</span>
+            <span class="price-label">정밀 진로 리포트 · 추가 구독 없음</span>
+          </div>
+          <div class="price-amount">
+            <span class="won">₩10,000</span>
+            <span class="unit">/ 1회 · PDF 1부</span>
+          </div>
+          <ul class="price-terms">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1회성 결제 · <b>추가 구독·자동결제 없음</b></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>접수·입금 확인 후 <b>24시간 이내</b> 회신 이메일로 PDF 발송</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>성적·약점 교차 분석 + <b>현실 목표 3단계</b> + <b>12주 실행 로드맵</b></span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>회신 이메일·원본 성적표는 <b>발송 후 즉시 영구 파기</b></span></li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#report-form">신청서 작성하기</a>
+        </div>
+      </div>
+
+      <!-- Comparison -->
+      <div class="compare-wrap" aria-label="무료 진단과 1만 원 정밀 리포트 비교">
+        <table class="compare-table" aria-label="무료 3분 진단과 1만 원 정밀 리포트 비교표">
+          <thead>
+            <tr>
+              <th scope="col">구분</th>
+              <th scope="col">무료 3분 진단</th>
+              <th scope="col" class="paid">1만 원 정밀 리포트</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">진단 방식</th>
+              <td data-label="무료 3분 진단">RIASEC 12문항 자기응답</td>
+              <td data-label="1만 원 정밀 리포트" class="paid"><span class="tick">RIASEC + 성적표·과목·성격·취향·약점 교차 분석</span></td>
+            </tr>
+            <tr>
+              <th scope="row">성적 분석</th>
+              <td data-label="무료 3분 진단">없음</td>
+              <td data-label="1만 원 정밀 리포트" class="paid"><span class="tick">내신·모의고사·학점의 편차, 발목 과목, 점수 상승 가성비 우선순위</span></td>
+            </tr>
+            <tr>
+              <th scope="row">약점 진단</th>
+              <td data-label="무료 3분 진단">없음</td>
+              <td data-label="1만 원 정밀 리포트" class="paid"><span class="tick">성격·학습/준비 패턴의 약점(미루기·완벽주의·끈기·대인 부담 등) 직설 분석</span></td>
+            </tr>
+            <tr>
+              <th scope="row">추천</th>
+              <td data-label="무료 3분 진단">일반 추천 학과·직무 4개</td>
+              <td data-label="1만 원 정밀 리포트" class="paid"><span class="tick">현실 목표 3단계 — 상향·적정·안정(또는 1·2·3순위 직무)과 진입 조건</span></td>
+            </tr>
+            <tr>
+              <th scope="row">실행 계획</th>
+              <td data-label="무료 3분 진단">일반 로드맵(참고용)</td>
+              <td data-label="1만 원 정밀 리포트" class="paid"><span class="tick">내 상황에 맞춘 12주 실행 계획 + 이번 주 당장 할 일</span></td>
+            </tr>
+            <tr>
+              <th scope="row">결과물</th>
+              <td data-label="무료 3분 진단">웹 화면 + 텍스트 복사</td>
+              <td data-label="1만 원 정밀 리포트" class="paid"><span class="tick">PDF 리포트 1부 (이메일 발송)</span></td>
+            </tr>
+            <tr>
+              <th scope="row">가격</th>
+              <td data-label="무료 3분 진단">0원 (계속 무료)</td>
+              <td data-label="1만 원 정밀 리포트" class="paid"><span class="tick">₩10,000 · 1회성 · 추가 구독 없음</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- TOC -->
+      <div class="result-block">
+        <h3 class="block-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h9l4 4v12H6z" stroke-linejoin="round"/><path d="M9 12h7M9 16h5" stroke-linecap="round"/></svg>
+          리포트 구성 미리보기 — 총 6챕터
+        </h3>
+        <p class="block-note">실제 리포트는 이 순서로 작성됩니다. 챕터별 분량은 신청자의 성적·상황에 따라 달라집니다.</p>
+        <div class="toc-grid">
+          <div class="toc-item">
+            <span class="toc-num">1</span>
+            <div>
+              <h4>핵심 강점·흥미 요약</h4>
+              <p>RIASEC 상위 유형과 동기 패턴, “이 사람은 어떤 환경에서 강한가”를 키워드로 정리합니다.</p>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">2</span>
+            <div>
+              <h4>성적·과목 약점 진단</h4>
+              <p>성적표 편차, 발목 잡는 과목, 점수 상승 가성비 우선순위(지금 올리면 효과가 큰 순), 선택과목 리스크를 짚습니다.</p>
+              <span class="wl">약점 진단</span>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">3</span>
+            <div>
+              <h4>성격·학습/준비 패턴 약점 진단</h4>
+              <p>미루기·완벽주의·끈기·대인 부담·회피 패턴을 직설적으로 분석하고, 바로 쓸 수 있는 대응 규칙을 제시합니다.</p>
+              <span class="wl">약점 진단</span>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">4</span>
+            <div>
+              <h4>현실 추천 진로 / 학과·직무 Top 3</h4>
+              <p>중·고등은 상향·적정·안정 3단계, 대학·취준은 1·2·3순위 직무로 정리하고 각 지원 조건과 진입 경로를 적습니다.</p>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">5</span>
+            <div>
+              <h4>피해야 할 선택 &amp; 현실 리스크</h4>
+              <p>이름만 보고 고르면 후회할 학과·직무, 졸업 후 실제 병목, 시간·비용 리스크를 솔직하게 다룹니다.</p>
+            </div>
+          </div>
+          <div class="toc-item">
+            <span class="toc-num">6</span>
+            <div>
+              <h4>구체적 개선 방향 + 12주 실행 로드맵</h4>
+              <p>성적·습관·활동·자격별로 이번 주 당장 할 일과 4주 단위 점검 기준을 정리한 실행 표를 담습니다.</p>
+              <span class="wl">개선 방향</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Steps -->
+      <div class="steps-line" aria-label="신청 및 진행 절차">
+        <div class="step-box"><div class="sn">STEP 1</div><div class="st">신청서 준비</div><div class="sd">이 페이지에서 내용을 정리합니다. 서버 저장 없음.</div></div>
+        <div class="step-box"><div class="sn">STEP 2</div><div class="st">이메일 발송</div><div class="sd">메일 앱에서 성적표 사진/PDF를 첨부해 보냅니다.</div></div>
+        <div class="step-box"><div class="sn">STEP 3</div><div class="st">확인·입금 안내</div><div class="sd">접수 확인 후 ₩10,000 결제/입금 방법을 회신합니다.</div></div>
+        <div class="step-box"><div class="sn">STEP 4</div><div class="st">PDF 리포트 발송</div><div class="sd">입금 확인 후 24시간 이내 메일로 발송합니다.</div></div>
+      </div>
+
+      <!-- Form -->
+      <div class="form-card" id="report-form">
+        <h3>정밀 리포트 신청서 준비</h3>
+        <p class="form-desc">정적 사이트라 <b>입력 내용은 서버로 전송·저장되지 않습니다.</b> 제출을 누르면 이 브라우저 안에서 신청서가 정리되고, 열린 메일 앱으로 보내는 링크가 만들어집니다. 실제 발송은 메일 앱에서 성적표를 첨부해 직접 하시면 됩니다.</p>
+
+        <form id="apply-form" novalidate>
+          <div class="form-grid">
+            <div class="field full" id="field-track">
+              <span class="flabel">트랙<span class="req">*</span></span>
+              <div class="radio-row" role="radiogroup" aria-label="트랙 선택">
+                <label class="radio-pill"><input type="radio" name="r-track" value="school" checked><span>🎒 중·고등학생</span></label>
+                <label class="radio-pill"><input type="radio" name="r-track" value="career"><span>🎓 대학생·취준생</span></label>
+              </div>
+            </div>
+
+            <div class="field" id="field-nickname">
+              <label for="r-nickname">닉네임 <span class="opt">선택 · 실명 불필요</span></label>
+              <input type="text" id="r-nickname" name="nickname" maxlength="24" placeholder="예: 고양이집사 (가명·이니셜 가능)" autocomplete="off">
+              <span class="field-help">실명은 받지 않습니다. 리포트에서 불러 드릴 이름으로만 쓰입니다.</span>
+            </div>
+
+            <div class="field" id="field-email">
+              <label for="r-email">회신 이메일<span class="req">*</span></label>
+              <input type="email" id="r-email" name="email" maxlength="120" placeholder="report@example.com" autocomplete="email" inputmode="email">
+              <span class="field-help">리포트 PDF와 결제/입금 안내를 보내 드릴 주소입니다.</span>
+              <p class="field-error" id="err-r-email" aria-live="polite"></p>
+            </div>
+
+            <div class="field" id="field-region">
+              <label for="r-region">권역<span class="req">*</span></label>
+              <select id="r-region" name="region">
+                <option value="">선택하세요</option>
+                <option value="서울·수도권">서울·수도권</option>
+                <option value="지방(광역시·도)">지방(광역시·도)</option>
+                <option value="기타">기타</option>
+              </select>
+              <p class="field-error" id="err-r-region" aria-live="polite"></p>
+            </div>
+
+            <div class="field" id="field-schooltype">
+              <label for="r-schooltype" id="r-schooltype-label">학교/소속 유형 (중·고등)<span class="req">*</span></label>
+              <select id="r-schooltype" name="schooltype"></select>
+              <span class="field-help">학교명은 받지 않습니다. 분석에 필요한 유형만 고릅니다.</span>
+              <p class="field-error" id="err-r-schooltype" aria-live="polite"></p>
+            </div>
+
+            <div class="field full" id="field-likes">
+              <label for="r-likes">좋아하는 것 / 취향<span class="req">*</span></label>
+              <textarea id="r-likes" name="likes" maxlength="400" placeholder="예: 유튜브 영상 편집, 게임 기획, 친구에게 설명해 주기, 숫자 맞추기 …"></textarea>
+              <p class="field-error" id="err-r-likes" aria-live="polite"></p>
+            </div>
+
+            <div class="field full" id="field-strengths">
+              <label for="r-strengths">잘하는 것 / 강점<span class="req">*</span></label>
+              <textarea id="r-strengths" name="strengths" maxlength="400" placeholder="예: 발표할 때 떨지 않음, 자료 정리를 잘함, 손으로 만드는 것에 강함 …"></textarea>
+              <p class="field-error" id="err-r-strengths" aria-live="polite"></p>
+            </div>
+
+            <div class="field full" id="field-dislikes">
+              <label for="r-dislikes">싫어하는 것 / 피하고 싶은 것 <span class="opt">선택</span></label>
+              <textarea id="r-dislikes" name="dislikes" maxlength="400" placeholder="예: 사람 앞에서 말하기, 반복 업무, 수학 공식 암기, 시험 압박 …"></textarea>
+            </div>
+
+            <div class="field full" id="field-weakness">
+              <label for="r-weakness">성격·공부/준비에서 스스로 느끼는 약점이나 막히는 부분<span class="req">*</span></label>
+              <textarea id="r-weakness" name="weakness" maxlength="400" placeholder="예: 시작을 자꾸 미룸 / 완벽하게 해야 다음으로 못 넘어감 / 시험 기간에만 몰아서 함 / 친구 부탁을 거절 못 함 …"></textarea>
+              <span class="field-help">솔직하게 적을수록 약점 진단과 개선 방향이 정확해집니다. 약점은 그대로 분석에 반영됩니다.</span>
+              <p class="field-error" id="err-r-weakness" aria-live="polite"></p>
+            </div>
+
+            <div class="field full" id="field-concern">
+              <label for="r-concern">현재 가장 큰 고민<span class="req">*</span></label>
+              <textarea id="r-concern" name="concern" maxlength="400" placeholder="예: 내신이 4등급인데 학종을 써야 할지, 문과·이과를 어떻게 정할지, 지금 준비가 늦은 건지 …"></textarea>
+              <p class="field-error" id="err-r-concern" aria-live="polite"></p>
+            </div>
+
+            <div class="field full" id="field-grades">
+              <label for="r-grades">성적 요약 메모 <span class="opt">선택</span></label>
+              <textarea id="r-grades" name="grades" maxlength="400" placeholder="예: 내신 3.2등급, 수학 4등급·영어 2등급, 모의고사 국어 3·수학 4·영어 2·탐구 3 / 또는 학점 3.1/4.5, 전공 B, 토익 750"></textarea>
+              <span class="field-help">숫자를 모르면 비워 두고, 성적표 사진/PDF로 보내셔도 됩니다.</span>
+            </div>
+
+            <div class="file-notice" role="note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l9 16H3z" stroke-linejoin="round"/><path d="M12 10v4M12 16.5v.5" stroke-linecap="round"/></svg>
+              <div>
+                <div class="fn-title">성적표 첨부 방식 — 여기서는 파일을 업로드하지 않습니다</div>
+                <ul>
+                  <li><b>파일은 개인정보 보호를 위해 사이트 서버에 업로드·저장하지 않습니다.</b> 신청서를 정리한 뒤 열리는 메일 앱에서 성적표 사진/PDF를 첨부해 보내 주세요.</li>
+                  <li><b>성적표 첨부 시 이름·학번·학교명·증명사진은 가리고(모자이크·크롭) 보내셔도 분석에 아무 지장 없습니다.</b></li>
+                  <li>원본 성적표 파일과 회신 이메일은 리포트 발송 완료 후 즉시 영구 파기합니다.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="consent-box">
+              <label class="consent-item" id="consent-required-wrap">
+                <input type="checkbox" id="r-consent" name="consent">
+                <span class="ct">
+                  <b>[필수] 본인은 만 14세 이상이며, 회신 이메일·원본 성적표의 발송 후 즉시 파기 원칙을 확인했습니다.</b>
+                  <span class="sub">이 리포트는 만 14세 이상(중3·고등학생·대학생·취준생)만 신청할 수 있습니다. 만 14세 미만으로 확인되면 즉시 파기 후 신청이 취소됩니다. 이름·학교명·주민등록번호 등 불필요한 개인정보는 수집하지 않습니다.</span>
+                </span>
+              </label>
+              <p class="field-error" id="err-r-consent" aria-live="polite"></p>
+
+              <label class="consent-item" id="consent-stats-wrap">
+                <input type="checkbox" id="r-stats" name="stats">
+                <span class="ct">
+                  <b>[선택] 비식별·익명 통계 자료의 보관 및 홍보 활용에 동의합니다.</b>
+                  <span class="sub">이름·이메일·성적표 등 개인을 특정할 수 있는 정보를 <b>완전히 제거한</b> 요약 분석 값(트랙 구분, 권역·학교 유형, RIASEC 유형, 강약점·고민 카테고리 등)만 서비스 개선과 집계 통계·홍보 콘텐츠(예: “누적 고민 유형 Top 5”) 제작에 활용합니다. 동의하지 않아도 리포트 신청과 가격은 동일하며, 메일 본문에 [통계 활용 동의: Y/N]으로 기록됩니다.</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="apply-submit">신청서 준비하기</button>
+              <span class="privacy-note">아직 결제가 아닙니다. 입력값은 서버에 저장되지 않으며, <a href="privacy.html">개인정보 처리방침</a>을 따릅니다.</span>
+            </div>
+          </div>
+        </form>
+
+        <!-- 완료 카드 -->
+        <div class="app-done" id="app-done" hidden tabindex="-1">
+          <div class="done-head">
+            <span class="okmark" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12l4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <h4>신청서 준비 완료</h4>
+              <p>아직 발송 전입니다. 아래 내용을 확인하고 메일 앱으로 보내 주세요.</p>
+            </div>
+          </div>
+          <div class="done-body">
+            <div class="done-summary" id="done-summary"></div>
+            <div class="done-actions">
+              <a class="btn btn-primary" id="mailto-link" href="mailto:eocntkfkd1@gmail.com">이메일로 성적표 첨부·신청하기</a>
+              <button type="button" class="btn btn-secondary" id="btn-copy-apply">내용 복사</button>
+            </div>
+            <div class="done-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l9 16H3z" stroke-linejoin="round"/><path d="M12 10v4M12 16.5v.5" stroke-linecap="round"/></svg>
+              <span><b>아직 발송 전입니다.</b> 열린 메일 앱에 성적표 사진/PDF를 첨부해 보내 주세요. 확인 후 ₩10,000 결제/입금 안내를 회신해 드립니다. 메일 앱이 본문을 길이 제한으로 자르면 <b>‘내용 복사’</b>로 전체 내용을 붙여넣으세요. 성적표의 이름·학번·학교명·증명사진은 가려도 됩니다.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2563EB"/><circle cx="16" cy="16" r="9.4" fill="none" stroke="#fff" stroke-width="1.5" opacity=".5"/><path d="M21.8 10.2l-3.4 8.2-8.2 3.4 3.4-8.2z" fill="#fff"/><circle cx="16" cy="16" r="1.5" fill="#2563EB"/></svg>
+          진로 나침반
+        </span>
+        <p class="footer-desc">중·고등학생과 대학생·취준생을 위한 무료 진로·적성 진단과 현실적인 학과·직무 탐색. 로그인도, 서버 저장도, 가짜 후기도 없습니다.</p>
+        <p class="footer-contact">정밀 리포트 문의: <a href="mailto:eocntkfkd1@gmail.com">eocntkfkd1@gmail.com</a></p>
+      </div>
+      <nav class="footer-links" aria-label="바닥글 메뉴">
+        <a href="#quiz">3분 진단</a>
+        <a href="#explore">학과·직무 탐색</a>
+        <a href="#qna">현실 Q&amp;A</a>
+        <a href="#report">1만 원 리포트</a>
+        <a href="about.html">서비스 소개</a>
+        <a href="privacy.html">개인정보 처리방침</a>
+      </nav>
+    </div>
+    <p class="disclaimer"><b>꼭 읽어 주세요.</b> 본 진단은 흥미·성향 탐색을 위한 참고용 자기이해 도구이며, 공식 심리검사나 전문 진로상담을 대체하지 않습니다. 추천 학과·직무·준비 방법은 일반적인 참고 정보로, 개인의 성적·상황·모집 요강에 따라 달라집니다. 입시·채용 요건은 반드시 각 기관의 최신 공식 공고를 확인하세요. 1만 원 정밀 리포트는 만 14세 이상만 이용할 수 있으며, 만 14세 미만의 개인정보는 수집하지 않습니다.</p>
+    <p class="footer-bottom">© 2027 진로 나침반 (Career Compass). 모든 진단 결과는 사용자의 브라우저에만 저장됩니다.</p>
+  </div>
+</footer>
+
+<!-- Detail modal -->
+<dialog class="modal" id="detail-modal" aria-labelledby="modal-title">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <span class="m-cat" id="modal-cat"></span>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-tag" id="modal-tag"></p>
+      </div>
+      <button type="button" class="modal-close" id="modal-close" aria-label="닫기">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/data-core.js"></script>
+<script src="assets/data-explore.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
